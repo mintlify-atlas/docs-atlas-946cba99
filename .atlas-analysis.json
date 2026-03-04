@@ -1,0 +1,121 @@
+{
+  "projectType": "framework",
+  "projectName": "Conduit",
+  "projectDescription": "A self-hosted, modular backend framework for building scalable applications with ready-made modules and maximum flexibility.",
+  "theme": "aspen",
+  "primaryColor": "#4c4b9f",
+  "lightColor": "#a4a4cd",
+  "darkColor": "#1b98bc",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/modules",
+              "concepts/grpc-communication",
+              "concepts/service-discovery"
+            ]
+          },
+          {
+            "group": "Modules",
+            "pages": [
+              "modules/overview",
+              "modules/authentication",
+              "modules/authorization",
+              "modules/database",
+              "modules/router",
+              "modules/email",
+              "modules/storage",
+              "modules/chat",
+              "modules/sms",
+              "modules/push-notifications",
+              "modules/forms",
+              "modules/functions"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/custom-modules",
+              "development/configuration",
+              "development/admin-api"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/kubernetes",
+              "deployment/cli",
+              "deployment/environment-variables"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core API",
+            "pages": [
+              "api/core/overview",
+              "api/core/grpc-sdk",
+              "api/core/module-tools"
+            ]
+          },
+          {
+            "group": "Module APIs",
+            "pages": [
+              "api/modules/authentication-api",
+              "api/modules/database-api",
+              "api/modules/router-api",
+              "api/modules/storage-api"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Modular architecture with plug-and-play modules",
+    "Multiple authentication providers (local, OAuth, 2FA, teams)",
+    "Database abstraction supporting MongoDB and PostgreSQL",
+    "Auto-generated REST, GraphQL, and WebSocket APIs",
+    "gRPC-based microservices communication",
+    "Built-in admin dashboard",
+    "Self-hosted with Docker and Kubernetes support",
+    "Email, SMS, and push notification services",
+    "File storage with multiple cloud providers",
+    "Real-time chat functionality",
+    "Custom module development support"
+  ],
+  "publicApiSurface": [
+    "@conduitplatform/grpc-sdk - Core SDK for module development",
+    "@conduitplatform/module-tools - Utilities for building modules",
+    "@conduitplatform/commons - Shared types and utilities",
+    "Core - Central service orchestrator",
+    "Router - API routing and generation (REST/GraphQL/WebSockets)",
+    "Database - Schema and query management",
+    "Authentication - User authentication and management",
+    "Authorization - Resource access control",
+    "Email - Email sending service",
+    "Storage - File storage service",
+    "Chat - Real-time messaging",
+    "SMS - Text messaging and 2FA",
+    "PushNotifications - Mobile push notifications",
+    "Forms - Form submission handling",
+    "Functions - Custom serverless functions"
+  ]
+}
